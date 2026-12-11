@@ -1,0 +1,16 @@
+{
+  "name": "cravecraft-workspace",
+  "version": "1.0.0",
+  "description": "Root workspace wrapper delegating npm scripts to CRAVECRAFT/",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix CRAVECRAFT run dev",
+    "build": "npm --prefix CRAVECRAFT run build",
+    "start": "npm --prefix CRAVECRAFT run start",
+    "lint": "npm --prefix CRAVECRAFT run lint",
+    "typecheck": "npm --prefix CRAVECRAFT run typecheck",
+    "test": "npm --prefix CRAVECRAFT test",
+    "test:watch": "npm --prefix CRAVECRAFT run test:watch",
+    "install:app": "npm --prefix CRAVECRAFT install"
+  }
+}

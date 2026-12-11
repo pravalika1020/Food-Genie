@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.next-dev/
+.env
+.env*.local
+.expo/
+dist/
+build/
+coverage/
+.vercel
+.DS_Store
+*.log
+next-env.d.ts
+tsconfig.tsbuildinfo
+.cravecraft-demo-db.json

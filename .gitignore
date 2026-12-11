@@ -1,0 +1,22 @@
+# Dependencies & build artifacts
+**/node_modules/
+**/.next/
+**/.next-dev/
+**/dist/
+**/build/
+**/coverage/
+**/.vercel
+**/.expo/
+
+# Environment & secrets
+**/.env
+**/.env*.local
+!**/.env.example
+
+# Generated runtime & TypeScript cache files
+**/.cravecraft-demo-db.json
+**/tsconfig.tsbuildinfo
+**/next-env.d.ts
+**/*.log
+.DS_Store
+Thumbs.db
